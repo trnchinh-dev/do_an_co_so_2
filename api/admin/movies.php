@@ -40,7 +40,6 @@ try {
 
 /**
  * Tạo chuỗi slug không dấu từ tên phim tiếng Việt
- *
  * @param string $text Chuỗi tiếng Việt
  * @return string Chuỗi slug (VD: "mat-ma-cau-rong")
  */
@@ -348,4 +347,3 @@ function handleAdminDeleteMovie(): void
 
     sendJson(true, 'Đã xóa bộ phim khỏi hệ thống thành công.');
 }
-

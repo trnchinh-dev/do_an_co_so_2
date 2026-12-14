@@ -2,7 +2,6 @@
 
 SET NAMES utf8mb4;
 
--- Tạo CSDL nếu chưa tồn tại và thiết lập bảng mã tiếng Việt đầy đủ (utf8mb4)
 CREATE DATABASE IF NOT EXISTS cinego
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;

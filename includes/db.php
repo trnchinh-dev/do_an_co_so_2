@@ -7,7 +7,6 @@ declare(strict_types=1);
 // Rất quan trọng để đồng bộ thời gian giữ ghế 5 phút (expires_at) với MySQL
 date_default_timezone_set('Asia/Ho_Chi_Minh');
 
-// Cấu hình thông số kết nối MySQL mặc định trên XAMPP
 define('DB_HOST', '127.0.0.1');
 define('DB_PORT', '3306');
 define('DB_NAME', 'cinego');
@@ -32,16 +31,12 @@ class Database
     /**
      * Đặt hàm khởi tạo là private để ngăn bên ngoài dùng từ khóa "new Database()"
      */
-    private function __construct()
-    {
-    }
+    private function __construct() {}
 
     /**
      * Ngăn việc nhân bản (clone) đối tượng Singleton
      */
-    private function __clone()
-    {
-    }
+    private function __clone() {}
 
     /**
      * Lấy đối tượng kết nối PDO duy nhất. Nếu chưa có thì khởi tạo mới.
@@ -103,4 +98,3 @@ function getDB(): PDO
 {
     return Database::getConnection();
 }
-

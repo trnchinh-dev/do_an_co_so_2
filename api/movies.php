@@ -49,7 +49,7 @@ function handleListMovies(): void
     $keyword   = cleanInput($_GET['q'] ?? '');
     $ageRating = cleanInput($_GET['age_rating'] ?? '');
     $page      = max(1, (int)($_GET['page'] ?? 1));
-    $limit     = (int)($_GET['limit'] ?? 0); // 0 = trả toàn bộ (dùng cho trang chủ)
+    $limit     = (int)($_GET['limit'] ?? 0);
     if ($limit > 50) {
         $limit = 50;
     }
@@ -215,4 +215,3 @@ function handleMovieDetail(): void
         'available_dates' => $availableDates
     ]);
 }
-
